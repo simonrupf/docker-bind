@@ -1,6 +1,6 @@
 ### ISC BIND9 Container (Stable: 9.20.xx) built on top of Alpine
-### Last update: 04-07-26
-### Latest Stable Docker Tag: 9.20.24-r0
+### Last update: 05-12-26
+### Latest Stable Docker Tag: 9.20.30-r1
 
 NOTE: "Last Update" is the date of the latest DockerHub build.
 
